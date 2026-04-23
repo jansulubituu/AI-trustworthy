@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+
+# Data & Notebooks
+data/
+.ipynb_checkpoints/
+
+
+# Checkpoints
+# Lưu ý: Nếu ckpt.pth > 100MB thì nên dùng Git LFS. 
+# Với MobileNetV2 (~9MB) thì có thể đưa lên trực tiếp.
+# checkpoint/
